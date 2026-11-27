@@ -1,0 +1,19 @@
+# Python 3.12, Windows 11, CPU only (tested)
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+# torch CPU build: pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchvision==0.29.2
+# vietocr pins old dependency versions: install it with --no-deps (see README)
+einops==0.2.0
+gdown==6.5.2
+prefetch_generator==1.0.1
+pymupdf==2.1
+opencv-python==5.0.0.93
+numpy==2.2.3
+pandas==2.2.3
+openpyxl==3.1.5
+XlsxWriter==3.3.4
+pillow==10.2.0
+PyYAML==6.0.2
+tqdm==4.67.1
